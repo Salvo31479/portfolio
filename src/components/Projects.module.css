@@ -1,0 +1,75 @@
+.section { padding: 5rem 3rem; max-width: 1200px; margin: 0 auto; }
+.label { font-family: var(--font-mono); font-size: 0.7rem; color: var(--neon); letter-spacing: 0.15em; text-transform: uppercase; margin-bottom: 0.5rem; }
+.title { font-size: 2rem; font-weight: 700; letter-spacing: -0.02em; margin-bottom: 3rem; }
+.grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+
+.card {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-card);
+  overflow: hidden;
+  cursor: pointer;
+  position: relative;
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  transition: border-color var(--transition-slow);
+  text-decoration: none;
+  display: block;
+}
+.cardHovered { border-color: var(--neon-border); }
+
+
+.cardImg {
+  width: 100%;
+  aspect-ratio: 16/10;
+  position: relative;
+  overflow: hidden;
+  background: #0d0d0d;
+}
+.iframe {
+ width: 200%;
+  height: 200%;
+  border: none;
+  transform: scale(0.5);
+  transform-origin: top left;
+  position: absolute;
+  top: -25%;
+  left: 0;
+}
+.iframeOverlay {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: rgba(0, 0, 0, 0.1);
+  transition: background var(--transition);
+}
+.cardHovered .iframeOverlay { background: transparent; }
+
+
+.loader {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #0d0d0d;
+  z-index: 2;
+}
+@keyframes pulse {
+  0%, 100% { opacity: 0.3; transform: scale(0.8); }
+  50%       { opacity: 1;   transform: scale(1.2); }
+}
+.loaderDot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--neon);
+  animation: pulse 1s ease-in-out infinite;
+}
+
+.cardBody { padding: 1.2rem 1.3rem 1.5rem; }
+.cardTag { font-family: var(--font-mono); font-size: 0.65rem; color: var(--neon); letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 0.5rem; }
+.cardTitle { font-size: 1rem; font-weight: 600; color: var(--text); margin-bottom: 0.4rem; }
+.cardDesc { font-size: 0.8rem; color: var(--muted-dark); line-height: 1.5; }
+.cardArrow { position: absolute; bottom: 1.1rem; right: 1.1rem; color: var(--neon); font-size: 1rem; opacity: 0; transition: opacity var(--transition), transform var(--transition); }
+.cardArrowVisible { opacity: 1; transform: translate(2px, -2px); }

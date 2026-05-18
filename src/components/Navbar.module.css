@@ -1,0 +1,49 @@
+.nav {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.2rem 3rem;
+  background: rgba(5, 5, 5, 0.92);
+  -webkit-backdrop-filter: blur(16px);
+  backdrop-filter: blur(16px);
+  border-bottom: 1px solid var(--neon-border-dim);
+}
+.logo {
+  font-family: var(--font-mono);
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--neon);
+}
+.logoAccent { color: var(--text); }
+.links { display: flex; gap: 2.5rem; list-style: none; }
+.link {
+  text-decoration: none;
+  color: var(--muted-dark);
+  font-size: 0.875rem;
+  font-weight: 500;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  transition: color var(--transition);
+}
+.link:hover { color: var(--neon); }
+.langBtn {
+  background: transparent;
+  color: var(--neon);
+  border: 1px solid rgba(0, 255, 136, 0.3);
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 0.4rem 0.8rem;
+  border-radius: 2rem;
+  cursor: pointer;
+  letter-spacing: 0.1em;
+  transition: background var(--transition), color var(--transition);
+}
+
+.langBtn:hover {
+  background: var(--neon);
+  color: var(--bg);
+}

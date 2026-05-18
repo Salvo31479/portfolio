@@ -1,0 +1,18 @@
+:root {
+  --neon: #00ff88;
+  --neon-dim: rgba(0, 255, 136, 0.15);
+  --neon-border: rgba(0, 255, 136, 0.5);
+  --neon-border-dim: rgba(0, 255, 136, 0.1);
+  --bg: #050505;
+  --card-bg: rgba(11, 11, 11, 0.88);
+  --border: #1e1e1e;
+  --text: #e8e8e8;
+  --muted: #888;
+  --muted-dark: #666;
+  --font-main: 'Space Grotesk', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+  --radius-card: 12px;
+  --radius-sm: 4px;
+  --transition: 0.2s ease;
+  --transition-slow: 0.5s ease;
+}
