@@ -1,0 +1,20 @@
+.section { padding: 0 3rem 5rem; max-width: 1200px; margin: 0 auto; }
+.divider { width: 40px; height: 2px; background: var(--neon); margin-bottom: 1rem; }
+.label { font-family: var(--font-mono); font-size: 0.7rem; color: var(--neon); letter-spacing: 0.15em; text-transform: uppercase; margin-bottom: 0.5rem; }
+.title { font-size: 2rem; font-weight: 700; letter-spacing: -0.02em; margin-bottom: 3rem; }
+.grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; }
+.card {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-card);
+  padding: 1.2rem;
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+  transition: border-color var(--transition);
+}
+.card:hover { border-color: rgba(0, 255, 136, 0.35); }
+.icon { font-size: 1.4rem; margin-bottom: 0.6rem; }
+.name { font-size: 0.875rem; font-weight: 600; margin-bottom: 0.3rem; }
+.sublabel { font-size: 0.75rem; color: var(--muted-dark); }
+.barBg { height: 3px; background: #1a1a1a; border-radius: 2px; margin-top: 0.8rem; }
+.barFill { height: 3px; border-radius: 2px; background: var(--neon); transition: width 1.2s ease; }
